@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shoaib Raza | Web and Android App Developer</title>
+<meta name="claude:search" content="Portfolio and business website of Shoaib Raza, a web developer and Android app developer. Visitors read about his services, see open career roles and send a project enquiry by email or WhatsApp. Colourful indigo, coral and teal design with Home, About, Services, Careers and Contact pages. Similar to a freelance developer or small software studio site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E4EAF3;--surface:#F6F8FC;--ink:#14213D;--muted:#4A5877;--indigo:#2F5BD8;--coral:#FF5C7A;--teal:#10BFAE;--sun:#FFC83D;--line:#C5D0E2;--btn-bg:#2F5BD8;--btn-fg:#FFFFFF;--hero:#14306B;--hero-ink:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#100D2B;--surface:#1A1647;--ink:#F2F0FF;--muted:#A9A4D6;--indigo:#8B82FF;--coral:#FF7A92;--teal:#2DD4C0;--sun:#FFD24D;--line:#2C2766;--btn-bg:#8B82FF;--btn-fg:#100D2B;--hero:#1A1647;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#100D2B;--surface:#1A1647;--ink:#F2F0FF;--muted:#A9A4D6;--indigo:#8B82FF;--coral:#FF7A92;--teal:#2DD4C0;--sun:#FFD24D;--line:#2C2766;--btn-bg:#8B82FF;--btn-fg:#100D2B;--hero:#1A1647;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+h1,h2,h3{font-family:Sora,"Segoe UI",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:800}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:700}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo i{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--coral),var(--sun));display:inline-block}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--ink);background:var(--bg)}
+nav a[aria-current="page"]{background:var(--indigo);color:var(--btn-fg)}
+@media(max-width:700px){.bar{flex-direction:column;align-items:stretch;gap:8px}nav{padding-bottom:2px}}
+main{max-width:1100px;margin:0 auto;padding:0 20px 60px}
+.hero{background:var(--hero);color:var(--hero-ink);border-radius:28px;margin-top:24px;padding:clamp(28px,6vw,64px);display:grid;grid-template-columns:minmax(0,640px);min-height:440px;align-items:center;overflow:hidden;position:relative}
+.hero p{color:#D6E0F5;font-size:1.15rem}
+.hero .tag{display:inline-block;background:var(--sun);color:#17123D;font-weight:600;padding:4px 14px;border-radius:999px;font-size:.95rem;margin-bottom:16px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.btn{display:inline-block;background:var(--btn-bg);color:var(--btn-fg);font-weight:600;padding:12px 24px;border-radius:12px;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.coral{background:#6B9BFF;color:#0B1B3A}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero>.float{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero>div:not(.float){position:relative;z-index:1}
+.tilt{position:absolute;right:-6%;top:-45%;width:62%;height:200%;display:flex;gap:16px;transform:rotate(14deg);opacity:.8}
+.hero>.float::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero) 30%,transparent 90%)}
+.col{flex:1;animation:slideup 36s linear infinite}
+.col.dn{animation-name:slidedown;animation-duration:42s}
+.pg{margin-bottom:16px;height:130px;border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.pg b{display:block;height:16px;background:var(--bar)}
+.pg u{display:block;height:46px;margin:8px;border-radius:8px;background:linear-gradient(120deg,var(--a),var(--b))}
+.pg s{display:block;height:7px;border-radius:4px;background:#D8DEEA;margin:7px 8px 0;width:70%}
+.pg s+s{width:48%}
+@keyframes slideup{to{transform:translateY(-50%)}}
+@keyframes slidedown{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+@media(max-width:800px){.tilt{width:120%;right:-35%;opacity:.55}}
+.stage{display:none}
+.slider{position:relative;margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.slides{display:flex;transition:transform .5s ease}
+.slide{min-width:100%;padding:44px 64px 64px;text-align:center}
+.slide h3{font-size:clamp(1.4rem,4vw,2.2rem);font-weight:700;margin:20px 0 6px}
+.slide p{margin:0 auto;color:var(--muted)}
+.vis{display:flex;justify-content:center;align-items:flex-end;gap:16px;min-height:120px;flex-wrap:wrap}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:var(--btn-bg);color:var(--btn-fg);font-size:1.7rem;line-height:1;cursor:pointer;z-index:2}
+.arrow.l{left:12px}.arrow.r{right:12px}
+.dots{position:absolute;bottom:20px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.dots button{width:11px;height:11px;border-radius:50%;border:0;background:var(--line);cursor:pointer;padding:0}
+.dots button[aria-current="true"]{background:var(--btn-bg);width:28px;border-radius:6px}
+.bw{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.4rem;font-family:Sora,sans-serif}
+.bwl{display:grid;gap:6px;justify-items:center;font-weight:600;font-size:.9rem;color:var(--muted)}
+.dv{display:block;background:var(--indigo);border-radius:8px}
+@media(max-width:600px){.slide{padding:32px 56px 60px}.bw{width:52px;height:52px;font-size:1.1rem}.vis{gap:10px}}
+.win{position:absolute;left:0;top:10px;width:78%;height:230px;background:#FFFFFF;border-radius:14px;box-shadow:0 20px 40px rgba(0,0,0,.3);overflow:hidden}
+.win b{display:block;height:28px;background:#EEEAFF}
+.win b::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#FF5C7A;margin:10px 0 0 12px;box-shadow:16px 0 0 #FFC83D,32px 0 0 #10BFAE}
+.win span{display:block;height:12px;border-radius:6px;margin:14px 16px 0;background:#D9D3FF}
+.win span.a{width:55%;background:#3B2FD6;height:18px}.win span.b{width:80%}.win span.c{width:65%}
+.win em{display:block;margin:18px 16px 0;height:60px;border-radius:10px;background:linear-gradient(120deg,#FF5C7A,#FFC83D)}
+.phone{position:absolute;right:0;bottom:0;width:128px;height:250px;background:#0B0820;border-radius:26px;padding:10px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.phone div{height:100%;border-radius:18px;background:#fff;padding:14px 10px;overflow:hidden}
+.phone i{display:block;height:46px;border-radius:10px;margin-bottom:10px}
+.phone i:nth-child(1){background:#10BFAE}.phone i:nth-child(2){background:#3B2FD6}.phone i:nth-child(3){background:#FF5C7A}.phone i:nth-child(4){background:#FFC83D}
+section.block{padding-top:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;border-left:8px solid var(--c,var(--indigo))}
+.card p{color:var(--muted);margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chips span{background:var(--surface);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-weight:600;font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:22px;counter-reset:s}
+.steps div{background:var(--surface);border-radius:16px;padding:20px;border:1px solid var(--line);counter-increment:s}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coral);color:#17123D;font-family:Sora,sans-serif;font-weight:800;margin-bottom:10px}
+.steps p{color:var(--muted);margin:0}
+.cta{background:linear-gradient(120deg,var(--indigo),var(--coral));color:#fff;border-radius:24px;padding:36px;margin-top:56px}
+.cta p{color:#fff}
+.cta .btn{background:#14306B;color:#fff}
+.page-head{padding-top:48px}
+.page-head p{color:var(--muted);font-size:1.15rem}
+.role{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-top:14px}
+.role h3{margin:0 0 2px}.role p{margin:0;color:var(--muted)}
+form{display:grid;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+label{font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.two{grid-template-columns:1fr}}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;margin-top:24px;align-items:start}
+@media(max-width:800px){.contact{grid-template-columns:1fr}}
+.way{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;text-decoration:none}
+.way b{display:block}.way small{color:var(--muted);font-size:1rem}
+.dot{width:12px;height:42px;border-radius:6px;flex:none}
+#note{font-weight:600;color:var(--teal);min-height:1.4em;margin:0}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);padding:24px 20px;font-size:.95rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.col{animation:none}.slides{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home"><i></i>Shoaib Raza</a>
+<nav aria-label="Main">
+<a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#careers">Careers</a><a href="#contact">Contact Us</a>
+</nav></div></header>
+
+<main>
+<div id="home">
+<div class="hero"><div class="float" aria-hidden="true">
+<div class="tilt" id="tilt"></div>
+</div>
+<div>
+<span class="tag">Web and Android developer</span>
+<h1>Websites and apps your customers enjoy using.</h1>
+<p>I’m Shoaib Raza. I design and build fast websites and Android apps for businesses, and I stay with you after launch.</p>
+<div class="btns"><a class="btn coral" href="#contact">Start a project</a><a class="btn ghost" href="#services">See services</a></div>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="win"><b></b><span class="a"></span><span class="b"></span><span class="c"></span><em></em></div>
+<div class="phone"><div><i></i><i></i><i></i><i></i></div></div>
+</div>
+</div>
+<section class="block">
+<h2>What I can build for you</h2>
+<div class="grid">
+<div class="card" style="--c:var(--indigo)"><h3>Business websites</h3><p>Clear, fast pages that work on every screen and help customers contact you.</p></div>
+<div class="card" style="--c:var(--teal)"><h3>Android apps</h3><p>From first idea to a live Google Play listing.</p></div>
+<div class="card" style="--c:var(--coral)"><h3>Web apps and dashboards</h3><p>Booking, admin and reporting tools built around how your team works.</p></div>
+</div>
+</section>
+<section class="block" aria-roledescription="carousel" aria-label="Why clients choose me">
+<h2 style="text-align:center">Built to work everywhere</h2>
+<div class="slider" id="slider">
+<button class="arrow l" id="prev" aria-label="Previous slide">‹</button>
+<div class="slides" id="slides"></div>
+<button class="arrow r" id="next" aria-label="Next slide">›</button>
+<div class="dots" id="dots"></div>
+</div>
+</section>
+<div class="cta"><h2>Have a project in mind?</h2><p>Tell me what you need. I’ll reply with a clear plan and a quote.</p><a class="btn" href="#contact">Contact me</a></div>
+</div>
+
+<div id="about" hidden>
+<div class="page-head"><h1>About Us</h1><p>I’m Shoaib Raza, a web and Android app developer. I build products that look professional, load quickly and are simple for your customers to use.</p></div>
+<h2>How I work</h2>
+<div class="steps">
+<div><h3>Talk</h3><p>We agree on your goals, users and budget.</p></div>
+<div><h3>Plan and design</h3><p>You see the layout and flow before any code is written.</p></div>
+<div><h3>Build</h3><p>I build in stages and show you progress along the way.</p></div>
+<div><h3>Launch and support</h3><p>I publish your product and fix issues after launch.</p></div>
+</div>
+<h2 style="margin-top:44px">Tools I use</h2>
+<div class="chips"><span>HTML and CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Kotlin</span><span>Flutter</span><span>Firebase</span><span>REST APIs</span><span>Figma</span></div>
+</div>
+
+<div id="services" hidden>
+<div class="page-head"><h1>Our Services</h1><p>Everything you need to get your business online and in your customers’ hands.</p></div>
+<div class="grid">
+<div class="card" style="--c:var(--indigo)"><h3>Website development</h3><p>Fast, responsive websites for businesses, portfolios and online stores.</p></div>
+<div class="card" style="--c:var(--teal)"><h3>Android app development</h3><p>Native and cross-platform apps, from idea to Play Store listing.</p></div>
+<div class="card" style="--c:var(--coral)"><h3>UI and UX design</h3><p>Clear layouts and flows that people can use without instructions.</p></div>
+<div class="card" style="--c:var(--sun)"><h3>Web apps and dashboards</h3><p>Admin panels, booking systems and reports for your team.</p></div>
+<div class="card" style="--c:var(--indigo)"><h3>Payments and integrations</h3><p>UPI and card payments, login, notifications and third-party APIs.</p></div>
+<div class="card" style="--c:var(--teal)"><h3>Maintenance and support</h3><p>Updates, bug fixes and hosting help after launch.</p></div>
+</div>
+<div class="cta"><h2>Not sure what you need?</h2><p>Describe your idea and I’ll suggest the simplest way to build it.</p><a class="btn" href="#contact">Get a free consultation</a></div>
+</div>
+
+<div id="careers" hidden>
+<div class="page-head"><h1>Careers</h1><p>Join the team and work on real websites and apps for real clients. Choose a role below or send your CV.</p></div>
+<div class="role"><div><h3>Frontend Developer</h3><p>Remote or hybrid · Full-time</p></div><a class="btn" data-role="Frontend Developer" href="#contact">Apply now</a></div>
+<div class="role"><div><h3>Android Developer (Kotlin or Flutter)</h3><p>Remote or hybrid · Full-time</p></div><a class="btn" data-role="Android Developer" href="#contact">Apply now</a></div>
+<div class="role"><div><h3>UI and UX Designer</h3><p>Remote · Part-time or internship</p></div><a class="btn" data-role="UI and UX Designer" href="#contact">Apply now</a></div>
+<p style="margin-top:20px;color:var(--muted)">Don’t see your role? Use the contact page to send your CV and portfolio.</p>
+</div>
+
+<div id="contact" hidden>
+<div class="page-head"><h1>Contact Us</h1><p>Tell me about your project. I read every message and reply as soon as I can.</p></div>
+<div class="contact">
+<div>
+<a class="way" id="mailway" href="#"><span class="dot" style="background:var(--indigo)"></span><span><b>Email</b><small id="emailtxt"></small></span></a>
+<a class="way" id="waway" href="#" target="_blank" rel="noopener"><span class="dot" style="background:var(--teal)"></span><span><b>WhatsApp</b><small>Message me directly</small></span></a>
+<div class="way"><span class="dot" style="background:var(--coral)"></span><span><b>Response time</b><small>Usually within one working day</small></span></div>
+</div>
+<form id="f">
+<div class="two"><label>Your name<input name="name" required autocomplete="name"></label><label>Your email<input name="email" type="email" required autocomplete="email"></label></div>
+<label>What do you need?<select name="type"><option>Website</option><option>Android app</option><option>Web app or dashboard</option><option>UI and UX design</option><option>Job application</option><option>Something else</option></select></label>
+<label>Message<textarea name="msg" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<p id="note" role="status"></p>
+</form>
+</div>
+</div>
+</main>
+<footer>© Shoaib Raza. Web and Android app development.</footer>
+
+<script>
+var SHEET_URL="",EMAIL="corpraza18@gmail.com",WHATSAPP="910000000000";
+var views=["home","about","services","careers","contact"],names={home:"Home",about:"About Us",services:"Our Services",careers:"Careers",contact:"Contact Us"};
+function route(){
+var h=location.hash.slice(1);if(views.indexOf(h)<0)h="home";
+views.forEach(function(v){document.getElementById(v).hidden=v!==h});
+document.querySelectorAll("nav a").forEach(function(a){if(a.getAttribute("href")==="#"+h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+document.title=(h==="home"?"":names[h]+" | ")+"Shoaib Raza | Web and Android App Developer";
+window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+(function(){var P=[["#3B2FD6","#FF5C7A","#EEEAFF"],["#10BFAE","#2F5BD8","#E3F7F4"],["#FFC83D","#FF5C7A","#FFF4D6"],["#2F5BD8","#6B9BFF","#E4ECFF"],["#FF5C7A","#FFC83D","#FFE4EA"],["#14306B","#10BFAE","#DDE6F5"]],t=document.getElementById("tilt"),h="",c,i,j,k;
+for(c=0;c<4;c++){h+='<div class="col'+(c%2?" dn":"")+'">';for(k=0;k<2;k++)for(i=0;i<5;i++){j=(c*2+i)%P.length;h+='<div class="pg" style="--a:'+P[j][0]+';--b:'+P[j][1]+';--bar:'+P[j][2]+'"><b></b><u></u><s></s><s></s></div>'}h+='</div>'}
+t.innerHTML=h})();
+(function(){
+var BR=[["Chrome","#2F5BD8"],["Safari","#10BFAE"],["Firefox","#E8742A"],["Edge","#1B8FA8"],["Opera","#E0445F"]],bh="";
+BR.forEach(function(b){bh+='<div class="bwl"><span class="bw" style="background:'+b[1]+'">'+b[0].charAt(0)+'</span>'+b[0]+'</div>'});
+var S=[["Websites compatible with all browsers","Tested on Chrome, Safari, Firefox, Edge and Opera.",bh],
+["Looks right on every screen","Phone, tablet, laptop and desktop.",'<i class="dv" style="width:130px;height:84px"></i><i class="dv" style="width:72px;height:96px;background:var(--teal)"></i><i class="dv" style="width:42px;height:80px;background:var(--coral)"></i>'],
+["Fast loading pages","Light code and optimised images keep visitors on your site.",'<i class="dv" style="width:26px;height:30px;background:var(--sun)"></i><i class="dv" style="width:26px;height:50px;background:var(--teal)"></i><i class="dv" style="width:26px;height:70px;background:var(--indigo)"></i><i class="dv" style="width:26px;height:90px;background:var(--coral)"></i><i class="dv" style="width:26px;height:110px;background:var(--teal)"></i>'],
+["Android apps ready for Google Play","Built, tested and prepared for your store listing.",'<i class="dv" style="width:70px;height:112px;background:var(--teal);border-radius:14px"></i><i class="dv" style="width:70px;height:92px;background:var(--indigo);border-radius:14px"></i>'],
+["Secure forms and easy payments","Contact forms, UPI and card payments set up safely.",'<span class="bw" style="width:90px;height:90px;font-size:2.2rem;background:var(--coral);color:#17123D">₹</span>']];
+var el=document.getElementById("slides"),dt=document.getElementById("dots"),n=S.length,i=0,tm,h="",d="",x0=0;
+S.forEach(function(s,k){h+='<div class="slide" role="group" aria-roledescription="slide" aria-label="'+(k+1)+' of '+n+'"><div class="vis" aria-hidden="true">'+s[2]+'</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>';d+='<button aria-label="Go to slide '+(k+1)+'"></button>'});
+el.innerHTML=h;dt.innerHTML=d;var B=dt.children;
+function go(k){i=(k+n)%n;el.style.transform="translateX(-"+i*100+"%)";for(var j=0;j<n;j++)B[j].setAttribute("aria-current",j===i)}
+function play(){stop();if(!matchMedia("(prefers-reduced-motion:reduce)").matches)tm=setInterval(function(){go(i+1)},5000)}
+function stop(){clearInterval(tm)}
+document.getElementById("prev").onclick=function(){go(i-1)};
+document.getElementById("next").onclick=function(){go(i+1)};
+for(var j=0;j<n;j++)(function(j){B[j].onclick=function(){go(j)}})(j);
+var sl=document.getElementById("slider");
+sl.addEventListener("mouseenter",stop);sl.addEventListener("mouseleave",play);sl.addEventListener("focusin",stop);sl.addEventListener("focusout",play);
+sl.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+sl.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(dx<0?i+1:i-1)});
+go(0);play();
+})();
+document.getElementById("emailtxt").textContent=EMAIL;
+document.getElementById("mailway").href="mailto:"+EMAIL;
+document.getElementById("waway").href="https://wa.me/"+WHATSAPP;
+document.querySelectorAll("[data-role]").forEach(function(b){b.addEventListener("click",function(){var s=document.querySelector("select[name=type]");s.value="Job application";document.querySelector("textarea[name=msg]").value="I’d like to apply for the "+b.getAttribute("data-role")+" role.\n\nMy portfolio or CV link: "})});
+document.getElementById("f").addEventListener("submit",function(e){
+e.preventDefault();var d=new FormData(e.target);
+var body="Name: "+d.get("name")+"\nEmail: "+d.get("email")+"\nNeed: "+d.get("type")+"\n\n"+d.get("msg");
+var m="mailto:"+EMAIL+"?subject="+encodeURIComponent("New enquiry: "+d.get("type"))+"&body="+encodeURIComponent(body),n=document.getElementById("note");
+if(SHEET_URL){fetch(SHEET_URL,{method:"POST",mode:"no-cors",body:JSON.stringify({name:d.get("name"),email:d.get("email"),type:d.get("type"),msg:d.get("msg")})}).then(function(){e.target.reset();n.textContent="Thank you. Your message was sent and I will reply soon."}).catch(function(){location.href=m})}
+else{location.href=m;n.textContent="Your email app should open with the message ready. Press send to finish."}
+});
+</script>
+</body>
+</html>
